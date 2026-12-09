@@ -2,7 +2,8 @@
 
 Version « informatique » (vectorielle, couleur) des croquis manuels sur la Loire-Atlantique
 et les utilisations de l'espace. Les idées, les catégories et les textes du croquis d'origine
-sont conservés à l'identique ; seule la mise en forme a été refaite.
+sont conservés à l'identique ; seule la mise en forme a été refaite. Le contour du département
+est tracé d'après la géographie officielle (IGN / france-geojson).
 
 ## Contenu
 
